@@ -1,0 +1,44 @@
+[user]
+	name = Ivan Leon
+	email = ivanleonaguilar@gmail.com
+[column]
+	ui = auto
+[branch]
+	sort = -committerdate
+[tag]
+	sort = version:refname
+[init]
+	defaultBranch = main
+[diff]
+	algorithm = histogram
+	colorMoved = plain
+	mnemonicPrefix = true
+	renames = true
+[push]
+	default = simple
+	autoSetupRemote = true
+	followTags = true
+[pull]
+	rebase = true
+[fetch]
+	prune = true
+	pruneTags = true
+	all = true
+[help]
+	autoCorrect = true
+[commit]
+	verbose = true
+[rerere]
+	enabled = true
+	autoUpdate = true
+[core]
+	excludesFile = ~/.gitignore
+	fsmonitor = true
+	untrackedCache = true
+	autocrlf = false
+[rebase]
+	autoSquash = true
+	autoStash = true
+	updateRefs = true
+[merge]
+	conflictStyle = zdiff3
