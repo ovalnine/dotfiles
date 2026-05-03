@@ -10,4 +10,4 @@ alias dotfiles='/usr/bin/git --git-dir="$HOME/.dotfiles/" --work-tree="$HOME"'
 source $ZSH/oh-my-zsh.sh
 
 # Default editor
-export EDITOR=subl
+export EDITOR=nvim
